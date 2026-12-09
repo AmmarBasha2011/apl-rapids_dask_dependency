@@ -1,20 +1,20 @@
 {
-  "name": "rapids_dask_dependency",
-  "package": "rapids-dask-dependency",
-  "version": "1.0.0",
-  "title": "مكتبة rapids_dask_dependency — مكتبة rapids_dask_dependency للغة APL للغة APL",
-  "description": "مكتبة rapids_dask_dependency للغة APL. كلمات عربية للغة APL تلف حزمة rapids_dask_dependency.",
-  "entry": "rapids_dask_dependency_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rapids-dask-dependency"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rapids_dask_dependency"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rapids_dask_dependency"
+ "name": "rapids_dask_dependency",
+ "package": "rapids-dask-dependency",
+ "version": "1.0.0",
+ "title": "مكتبة rapids_dask_dependency للغة APL",
+ "description": "مكتبة rapids_dask_dependency للغة APL. كلمات عربية للغة APL تلف حزمة rapids_dask_dependency.",
+ "entry": "rapids_dask_dependency_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rapids-dask-dependency"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rapids_dask_dependency"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rapids_dask_dependency"
 }
